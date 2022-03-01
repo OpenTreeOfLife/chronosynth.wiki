@@ -39,3 +39,8 @@ $ curl -X GET https://dates.opentreeoflife.org/v4/dates/synth_node_age/mrcaott10
 ```json
 {"query": "mrcaott1000311ott3643727", "synth_node_id": "mrcaott1000311ott3643727", "ot:source_node_ages": [{"age": 9.325001, "source_id": "ot_1592@tree1", "source_node": "node22956"}]}
  ```
+
+
+## Dated Tree
+
+curl --insecure -X POST https://dates.opentreeoflife.org/v4/dates/dated_tree -d '{"node_ids":["ott5329069", "ott7626128"]}'
