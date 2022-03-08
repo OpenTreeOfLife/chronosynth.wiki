@@ -42,5 +42,9 @@ $ curl -X GET https://dates.opentreeoflife.org/v4/dates/synth_node_age/mrcaott10
 
 
 ## Dated Tree
-
+```
 curl --insecure -X POST https://dates.opentreeoflife.org/v4/dates/dated_tree -d '{"node_ids":["ott5329069", "ott7626128"]}'
+```
+```
+curl --insecure -X POST https://dates.opentreeoflife.org/v4/dates/dated_tree -d '{"node_id":"mrcaott57890ott65740"}'
+```
