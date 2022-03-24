@@ -1,13 +1,11 @@
-Source trees are associated with studies (publications), and one study can contain multiple trees. OpenTree uses a Git repository of NexSON files as the central document store, called [phylesystem](https://github.com/OpenTreeOfLife/phylesystem). Code for an API for the OpenTree treestore is in [this Github repository](https://github.com/OpenTreeOfLife/phylesystem-api) and there is detailed [documentation of the datastore API](https://github.com/OpenTreeOfLife/phylesystem-api/blob/master/docs/README.md). We also have a [study index in neo4j](https://github.com/OpenTreeOfLife/oti) that provides methods that search across studies.
-
-
-
 
 This page is part of the [[Open Tree of Life Web APIs]].
 
 | URL                                        | Verb   | Summary                |
 | -------------------------------------------|--------|------------------------|
 |[`/dates/node_dates/{SYNTH_NODE_ID}`](#node_date) | GET | Returns a dictionary with dates for that node for each dated study that aligns with that node in the synth tree|
+|[`/dates/dated_node_dump`](#dated_node_dump) | GET | Returns a dictionary with metadata and node ages for every node in the syth tree for which there are dates|
+
 ### <a name="node_dates"></a>node_dates
 If no dated trees in phylesystem have a node that aligns with that synth node (which is true for most nodes in the tree) it will return a dictionary {'ot:source_node_ages':[]}
 
@@ -40,11 +38,18 @@ $ curl -X GET https://dates.opentreeoflife.org/v4/dates/synth_node_age/mrcaott10
 {"query": "mrcaott1000311ott3643727", "synth_node_id": "mrcaott1000311ott3643727", "ot:source_node_ages": [{"age": 9.325001, "source_id": "ot_1592@tree1", "source_node": "node22956"}]}
  ```
 
+### <a name="dated_tree"></a>dated_tree
 
-## Dated Tree
 ```
-curl --insecure -X POST https://dates.opentreeoflife.org/v4/dates/dated_tree -d '{"node_ids":["ott5329069", "ott7626128"]}'
+curl -X POST https://dates.opentreeoflife.org/v4/dates/dated_tree -d '{"node_ids":["ott5329069", "ott7626128"]}'
 ```
 ```
-curl --insecure -X POST https://dates.opentreeoflife.org/v4/dates/dated_tree -d '{"node_id":"mrcaott57890ott65740"}'
+curl -X POST https://dates.opentreeoflife.org/v4/dates/dated_tree -d '{"node_id":"mrcaott57890ott65740"}'
 ```
+
+### <a name="dated_nodes_dump"></a>dates_dump
+
+```
+curl -X POST https://dates.opentreeoflife.org/v4/dates/dated_nodes_dump'
+```
+
