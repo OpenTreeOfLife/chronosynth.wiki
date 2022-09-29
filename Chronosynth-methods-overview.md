@@ -1,12 +1,18 @@
 Chronosynth matches dates from input studies to nodes in the synthetic tree, using a phyloreferencing type approach.
 
-E.g. for this dated tree from Dos Reis et al (2015)
-https://tree.opentreeoflife.org/curator/study/view/ot_508/?tab=home&tree=tree2&conflict=synth
+E.g. for this [dated tree](https://tree.opentreeoflife.org/curator/study/view/ot_508/?tab=home&tree=tree2&conflict=synth) from Dos Reis et al (2015)
 
-we can see that this node 
-https://tree.opentreeoflife.org/curator/study/view/ot_508?tab=home&tree=tree2&node=node47
 
-aligns to the taxon Echinozoa in the synthetic tree.
-https://tree.opentreeoflife.org/opentree/argus/opentree13.4@ott669475
+we can see that this [node](https://tree.opentreeoflife.org/curator/study/view/ot_508?tab=home&tree=tree2&node=node47)
 
-(we can also make these node alignment statements for unnamed nodes in the synthetic tree)
+aligns to the taxon [Echinozoa in the synthetic tree.]
+(https://tree.opentreeoflife.org/opentree/argus/opentree13.4@ott669475)
+
+We can also make these node alignment statements between nodes in input trees and unnamed nodes in the synthetic tree.
+We use the otcetera conflict services to make these alignment statements (Redelings and Holder https://github.com/OpenTreeOfLife/otcetera).
+
+Chronosynth iterates over every dated tree in Phylesystem, and links the node ages of internal nodes in published trees to the nodes each align to in the synthetic tree.
+
+This information is directly available from the API either for single nodes via the call [/dates/node_dates/{SYNTH_NODE_ID}](https://github.com/OpenTreeOfLife/chronosynth/wiki/Draft-API-docs#node_date) or for every node using [/dates/dated_node_dump](https://github.com/OpenTreeOfLife/chronosynth/wiki/Draft-API-docs#dated_node_dump).
+
+
