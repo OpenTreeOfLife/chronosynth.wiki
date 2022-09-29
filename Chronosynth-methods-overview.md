@@ -5,8 +5,7 @@ E.g. for this [dated tree](https://tree.opentreeoflife.org/curator/study/view/ot
 
 we can see that this [node](https://tree.opentreeoflife.org/curator/study/view/ot_508?tab=home&tree=tree2&node=node47)
 
-aligns to the taxon [Echinozoa in the synthetic tree.]
-(https://tree.opentreeoflife.org/opentree/argus/opentree13.4@ott669475)
+aligns to the taxon [Echinozoa in the synthetic tree.](https://tree.opentreeoflife.org/opentree/argus/opentree13.4@ott669475)
 
 We can also make these node alignment statements between nodes in input trees and unnamed nodes in the synthetic tree.
 We use the otcetera conflict services to make these alignment statements (Redelings and Holder https://github.com/OpenTreeOfLife/otcetera).
