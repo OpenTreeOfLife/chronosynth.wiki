@@ -16,3 +16,4 @@ Chronosynth iterates over every dated tree in Phylesystem, and links the node ag
 This information is directly available from the API either for single nodes via the call [/dates/node_dates/{SYNTH_NODE_ID}](https://github.com/OpenTreeOfLife/chronosynth/wiki/Draft-API-docs#node_date) or for every node using [/dates/dated_node_dump](https://github.com/OpenTreeOfLife/chronosynth/wiki/Draft-API-docs#dated_node_dump).
 
 
+As of Sept 29, 2022, there are XX dated trees in Phylesystem, comprising YY dated nodes, which align to ZZ nodes in the synthetic tree.
