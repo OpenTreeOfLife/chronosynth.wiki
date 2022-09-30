@@ -20,3 +20,5 @@ As of Sept 29, 2022,
 We have a total of 94430 node dates (some nodes have many dates, some have one, many have no dates)
 These dates are from 263 trees in 202 studies.
 
+
+The dated tree API uses these dates, takes the mean date where there are multiple dates for a node, and uses [BLADJ](https://phylodiversity.net/bladj/) to smooth branch lengths.
