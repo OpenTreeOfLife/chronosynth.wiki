@@ -22,3 +22,5 @@ These dates are from 263 trees in 202 studies.
 
 
 The dated tree API uses these dates, takes the mean date where there are multiple dates for a node, and uses [BLADJ](https://phylodiversity.net/bladj/) to smooth branch lengths.
+
+If you run Chronosynth locally, you can get a better idea of uncertainty by sampling from the dates, and re-running the date smoothing.
